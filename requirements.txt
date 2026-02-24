@@ -1,0 +1,20 @@
+# Environment & .env support
+python-dotenv==1.0.1
+
+# LangChain core + OpenAI LLM
+langchain==0.1.149
+langchain-openai==0.1.24
+langchain-community==0.1.27
+
+# FAISS vector store
+faiss-cpu==1.7.4
+
+# Embedding model
+sentence-transformers==2.2.2
+
+# PDF loader
+pypdf==3.20.1
+
+# Optional: for FastAPI (if you add API later)
+fastapi==0.104.0
+uvicorn==0.25.2
